@@ -1,222 +1,505 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio | RH & Tecnologia</title>
+    <title>Maicon Anjos | Negócios, Processos & Tecnologia</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="#" class="logo">PORT<span>FÓLIO.</span></a>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#inicio" class="logo">MAICON<span>.</span></a>
 
-            <ul class="menu">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#formacao">Formação</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+                <ul class="menu">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Soluções</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+
+                <!-- Substitua SEU_NUMERO pelo DDI + DDD + número, ex: 5551999999999 -->
+                <a href="https://wa.me/5551999999999?text=Ol%C3%A1%20Maicon%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                    </svg>
+                    WhatsApp
+                </a>
+            </nav>
+        </div>
     </header>
 
     <main>
 
         <!-- INÍCIO -->
-        <section class="inicio" id="inicio">
+        <section class="hero" id="inicio">
+            <div class="container">
+                <div class="hero-grid">
 
-            <div class="inicio-texto">
-                <p class="subtitulo">OLÁ, SEJA BEM-VINDO!</p>
+                    <div>
+                        <span class="tag">
+                            <span class="status"></span>
+                            NEGÓCIOS, PROCESSOS & TECNOLOGIA
+                        </span>
 
-                <h1>
-                    RH, NEGÓCIOS E
-                    <span>TECNOLOGIA.</span>
-                </h1>
+                        <h1>
+                            Processos eficientes com
+                            <span>soluções inteligentes.</span>
+                        </h1>
 
-                <p class="descricao">
-                    Transformando processos, automatizando tarefas
-                    e conectando pessoas à tecnologia.
-                </p>
+                        <p class="hero-description">
+                            Eu entendo o problema do negócio antes de desenvolver a solução tecnológica.
+                            Uno 13 anos de experiência em RH e Departamento Pessoal à automação,
+                            análise de dados e desenvolvimento web para resolver gargalos operacionais.
+                        </p>
 
-                <div class="botoes">
-                    <a href="#sobre" class="btn-principal">Conheça minha história</a>
-                    <a href="#contato" class="btn-secundario">Entre em contato</a>
+                        <div class="hero-buttons">
+                            <a href="#contato" class="btn-primary">
+                                Solicitar diagnóstico ou orçamento
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                            <a href="#projetos" class="btn-outline">Ver projetos</a>
+                        </div>
+
+                        <div class="hero-info">
+                            <div>
+                                <strong>13+ anos</strong>
+                                <span>RH, DP e rotinas de negócio desde 2013</span>
+                            </div>
+                            <div>
+                                <strong>3 frentes</strong>
+                                <span>Processos, automação e web</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="visual-glow"></div>
+                        <div class="visual-card">
+                            <div class="visual-header">
+                                <span>VISÃO DE NEGÓCIO + TECH</span>
+                                <span class="online">● ATIVO</span>
+                            </div>
+
+                            <div class="visual-center">
+                                <div class="visual-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                        <path d="M2 17l10 5 10-5"/>
+                                        <path d="M2 12l10 5 10-5"/>
+                                    </svg>
+                                </div>
+                                <h3>Soluções aplicadas ao dia a dia</h3>
+                                <p>
+                                    Diagnóstico operacional, padronização de rotinas,
+                                    automação de planilhas e relatórios, além de páginas web sob medida.
+                                </p>
+                            </div>
+
+                            <div class="visual-skills">
+                                <div>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                        <circle cx="9" cy="7" r="4"/>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                    </svg>
+                                    <span>RH & Departamento Pessoal</span>
+                                </div>
+                                <div>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <polyline points="16 18 22 12 16 6"/>
+                                        <polyline points="8 6 2 12 8 18"/>
+                                    </svg>
+                                    <span>Excel, Python & Dados</span>
+                                </div>
+                                <div>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                        <path d="M3 9h18"/>
+                                        <path d="M9 21V9"/>
+                                    </svg>
+                                    <span>Dashboards & Controles</span>
+                                </div>
+                                <div>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M2 12h20"/>
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                    </svg>
+                                    <span>Landing Pages & Web</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="floating-card">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <div>
+                                <strong>Foco em resultado prático</strong>
+                                <span>Menos retrabalho e mais clareza</span>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
-
-            <div class="inicio-imagem">
-                <div class="imagem-fundo">
-                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700"
-                         alt="Tecnologia e trabalho em equipe">
-                </div>
-                <div class="etiqueta">
-                    <span>✦</span> RH + TECH
-                </div>
-            </div>
-
         </section>
 
         <!-- SOBRE -->
-        <section class="sobre" id="sobre">
-
-            <div class="titulo-secao">
-                <p>MINHA TRAJETÓRIA</p>
-                <h2>Sobre <span>mim.</span></h2>
-            </div>
-
-            <div class="sobre-conteudo">
-
-                <div class="sobre-texto">
-                    <h3>Experiência de negócio com visão tecnológica.</h3>
-
-                    <p>
-                        Sou formado em Recursos Humanos e atuo nas áreas
-                        de RH e Departamento Pessoal desde 2013.
-                    </p>
-
-                    <p>
-                        Ao longo dos anos, desenvolvi uma visão ampla dos
-                        processos organizacionais, identificando oportunidades
-                        de melhoria e otimização das rotinas.
-                    </p>
-
-                    <p>
-                        Com essa experiência, passei a utilizar a tecnologia
-                        como ferramenta de transformação, desenvolvendo
-                        melhorias, automatizando atividades e criando soluções
-                        para tornar os processos mais eficientes.
-                    </p>
-
-                    <p>
-                        Atualmente, venho ampliando meus conhecimentos em
-                        programação, análise de dados e desenvolvimento web.
-                    </p>
+        <section class="section sobre" id="sobre">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-label">SOBRE MIM</span>
+                    <h2>Trajetória de negócios com <span>visão tecnológica.</span></h2>
                 </div>
 
-                <div class="sobre-destaques">
-                    <div class="destaque">
-                        <h3>13+</h3>
-                        <p>Anos de experiência desde 2013</p>
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <p>
+                            Sou formado em Recursos Humanos e atuo nas áreas de RH e Departamento Pessoal
+                            desde 2013. Ao longo de 13 anos, acompanhei de perto as rotinas operacionais
+                            das empresas e aprendi a enxergar onde o tempo se perde e onde os processos falham.
+                        </p>
+                        <p>
+                            Essa vivência me deu uma leitura prática das necessidades de quem opera e de quem
+                            decide. Em vez de olhar apenas para a ferramenta, começo pelo fluxo real do trabalho
+                            para entender o que precisa ser organizado, padronizado ou automatizado.
+                        </p>
+                        <p>
+                            Hoje, uno essa bagagem em negócios à automação com Excel e Python, organização de dados
+                            e desenvolvimento web com HTML, CSS e JavaScript — construindo soluções claras,
+                            funcionais e alinhadas à realidade da empresa.
+                        </p>
+
+                        <a href="#contato" class="text-link">
+                            Vamos conversar sobre o seu cenário
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
                     </div>
 
-                    <div class="destaque">
-                        <h3>RH</h3>
-                        <p>Recursos Humanos e DP</p>
-                    </div>
-
-                    <div class="destaque">
-                        <h3>TECH</h3>
-                        <p>Tecnologia e automação</p>
+                    <div>
+                        <div class="metric-card">
+                            <span>DESDE 2013</span>
+                            <h3>13+ Anos em RH, DP e Negócios</h3>
+                            <p>Conhecimento prático de rotinas administrativas, pessoas, controles e fluxos internos.</p>
+                        </div>
+                        <div class="metric-card">
+                            <span>EFICIÊNCIA OPERACIONAL</span>
+                            <h3>Diagnóstico Antes da Ferramenta</h3>
+                            <p>Mapeamento do problema real para evitar automações complexas que não resolvem a base.</p>
+                        </div>
+                        <div class="metric-card">
+                            <span>SOLUÇÕES SOB MEDIDA</span>
+                            <h3>Dados, Automação e Presença Web</h3>
+                            <p>Planilhas inteligentes, scripts, indicadores e páginas digitais voltadas para conversão.</p>
+                        </div>
                     </div>
                 </div>
-
             </div>
         </section>
 
-        <!-- HABILIDADES -->
-        <section class="habilidades" id="habilidades">
+        <!-- SOLUÇÕES / SERVIÇOS -->
+        <section class="section servicos" id="servicos">
+            <div class="container">
+                <div class="section-heading center">
+                    <span class="section-label">SOLUÇÕES</span>
+                    <h2>Três frentes para <span>otimizar seu negócio.</span></h2>
+                    <p>
+                        Estrutura pensada para atender empresas que precisam organizar processos,
+                        reduzir tarefas manuais e fortalecer sua presença digital.
+                    </p>
+                </div>
 
-            <div class="titulo-secao">
-                <p>CONHECIMENTOS</p>
-                <h2>Minhas <span>habilidades.</span></h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <span class="service-number">FRENTE 01</span>
+                        <h3>Consultoria em RH, DP e Processos</h3>
+                        <p>
+                            Análise e melhoria de rotinas operacionais a partir de 13 anos de experiência prática.
+                        </p>
+                        <ul>
+                            <li>Mapeamento de processos</li>
+                            <li>Organização de rotinas de RH e DP</li>
+                            <li>Indicadores e controles gerenciais</li>
+                            <li>Melhoria de fluxos operacionais</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card featured">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6"/>
+                                <polyline points="8 6 2 12 8 18"/>
+                            </svg>
+                        </div>
+                        <span class="service-number">FRENTE 02</span>
+                        <h3>Automação e Inteligência de Dados</h3>
+                        <p>
+                            Transformação de tarefas repetitivas e planilhas soltas em rotinas mais rápidas e confiáveis.
+                        </p>
+                        <ul>
+                            <li>Automação com Excel</li>
+                            <li>Scripts em Python</li>
+                            <li>Tratamento e organização de dados</li>
+                            <li>Relatórios, dashboards e controles</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M2 12h20"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <span class="service-number">FRENTE 03</span>
+                        <h3>Desenvolvimento Web e Landing Pages</h3>
+                        <p>
+                            Páginas digitais estruturadas para apresentar serviços, gerar contatos e dar credibilidade.
+                        </p>
+                        <ul>
+                            <li>Landing pages personalizadas</li>
+                            <li>Sites institucionais</li>
+                            <li>Páginas para divulgação de serviços</li>
+                            <li>HTML, CSS e JavaScript</li>
+                        </ul>
+                    </article>
+                </div>
             </div>
+        </section>
 
-            <div class="cards">
+        <!-- DIFERENCIAL -->
+        <section class="diferencial" id="diferencial">
+            <div class="container">
+                <div class="diferencial-grid">
+                    <div class="diferencial-texto">
+                        <span class="section-label">DIFERENCIAL</span>
+                        <h2>Não é apenas código. <span>É resolver o problema certo.</span></h2>
+                        <p>
+                            Muitos profissionais começam pela ferramenta e entregam algo bonito ou técnico,
+                            mas desconectado da rotina real da equipe. Como conheço as dores de RH, DP e
+                            operação desde 2013, consigo identificar gargalos antes de construir.
+                        </p>
+                        <p>
+                            O resultado é uma solução mais simples de usar, com menos erro manual e maior
+                            aproveitamento do tempo da empresa.
+                        </p>
+                    </div>
 
-                <div class="card">
-                    <div class="icone">📊</div>
-                    <h3>Excel</h3>
-                    <p>Planilhas, fórmulas, controles e automação de processos.</p>
+                    <div>
+                        <div class="metric-card">
+                            <span>01. DIAGNÓSTICO</span>
+                            <h3>Entendimento do Cenário e Gargalos</h3>
+                            <p>Levantamento de como o processo funciona hoje e onde ocorrem falhas ou atrasos.</p>
+                        </div>
+                        <div class="metric-card">
+                            <span>02. PLANEJAMENTO</span>
+                            <h3>Desenho da Solução Ideal</h3>
+                            <p>Escolha da abordagem certa — seja ajustar o fluxo, automatizar dados ou criar uma página.</p>
+                        </div>
+                        <div class="metric-card">
+                            <span>03. EXECUÇÃO</span>
+                            <h3>Implementação e Clareza Operacional</h3>
+                            <p>Entrega estruturada para facilitar a rotina diária e apoiar decisões com dados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section projetos" id="projetos">
+            <div class="container">
+                <div class="section-heading center">
+                    <span class="section-label">PROJETOS E DEMONSTRAÇÕES</span>
+                    <h2>Trabalhos e <span>exemplos práticos.</span></h2>
+                    <p>
+                        Demonstrações e projetos que ilustram como aplico organização de processos,
+                        automação e desenvolvimento web.
+                    </p>
                 </div>
 
-                <div class="card">
-                    <div class="icone">📈</div>
-                    <h3>Análise de Dados</h3>
-                    <p>Organização de informações e apoio à tomada de decisão.</p>
-                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M3 3v18h18"/>
+                                <path d="M18 17V9"/>
+                                <path d="M13 17V5"/>
+                                <path d="M8 17v-3"/>
+                            </svg>
+                            <span>DEMONSTRAÇÃO • RH & DADOS</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Automação e Indicadores de RH</h3>
+                            <p>
+                                Modelo voltado ao controle de férias, organização de dados de pessoas e
+                                visualização de indicadores operacionais de forma estruturada.
+                            </p>
+                            <div class="project-tags">
+                                <span>Excel</span>
+                                <span>Indicadores de RH</span>
+                                <span>Demonstração</span>
+                            </div>
+                            <!-- Substitua pelo link do repositório ou demonstração quando publicar -->
+                            <a href="https://github.com/maiconanjosj" target="_blank" rel="noopener noreferrer" class="text-link">
+                                Ver no GitHub
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
 
-                <div class="card">
-                    <div class="icone">🐍</div>
-                    <h3>Python</h3>
-                    <p>Lógica de programação e automação de tarefas.</p>
-                </div>
+                    <article class="project-card">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6"/>
+                                <polyline points="8 6 2 12 8 18"/>
+                            </svg>
+                            <span>DEMONSTRAÇÃO • AUTOMAÇÃO</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Automação Administrativa com Python</h3>
+                            <p>
+                                Fluxo demonstrativo para consolidar informações, padronizar bases e reduzir
+                                etapas manuais na geração de relatórios recorrentes.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Automação</span>
+                                <span>Demonstração</span>
+                            </div>
+                            <!-- Substitua pelo link do repositório quando publicar -->
+                            <a href="https://github.com/maiconanjosj" target="_blank" rel="noopener noreferrer" class="text-link">
+                                Ver no GitHub
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
 
-                <div class="card">
-                    <div class="icone">🌐</div>
-                    <h3>HTML e CSS</h3>
-                    <p>Estruturação e estilização de páginas web.</p>
+                    <article class="project-card">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M2 12h20"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                            <span>WEB DESIGN • PROJETO</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>USEMARIAH</h3>
+                            <p>
+                                Landing page desenvolvida com foco em apresentação visual, identidade da marca
+                                e navegação clara para o público.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Landing Page</span>
+                            </div>
+                            <!-- Substitua pelo link oficial ou repositório autorizado da USEMARIAH -->
+                            <a href="https://github.com/maiconanjosj" target="_blank" rel="noopener noreferrer" class="text-link">
+                                Ver projeto
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
                 </div>
-
-                <div class="card">
-                    <div class="icone">💻</div>
-                    <h3>JavaScript</h3>
-                    <p>Conhecimentos em programação e interatividade web.</p>
-                </div>
-
-                <div class="card">
-                    <div class="icone">👥</div>
-                    <h3>RH e DP</h3>
-                    <p>Experiência em rotinas de RH, processos e Departamento Pessoal.</p>
-                </div>
-
             </div>
         </section>
 
         <!-- FORMAÇÃO -->
-        <section class="formacao" id="formacao">
+        <section class="section formacao" id="formacao">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-label">FORMAÇÃO</span>
+                    <h2>Base acadêmica e <span>aprendizado contínuo.</span></h2>
+                </div>
 
-            <div class="titulo-secao">
-                <p>APRENDIZADO CONTÍNUO</p>
-                <h2>Minha <span>formação.</span></h2>
-            </div>
+                <div class="formation-item">
+                    <span class="formation-date">2025 — 2026</span>
+                    <div>
+                        <h3>Curso Técnico em Informática</h3>
+                        <p>Formação voltada à tecnologia, lógica, dados e desenvolvimento de soluções digitais.</p>
+                    </div>
+                </div>
 
-            <div class="formacao-item">
-                <div class="ano">2025 — 2026</div>
-                <div>
-                    <h3>Curso Técnico em Informática</h3>
-                    <p>Formação em tecnologia, informática e desenvolvimento.</p>
+                <div class="formation-item">
+                    <span class="formation-date">CONCLUÍDA</span>
+                    <div>
+                        <h3>Gestão de Recursos Humanos</h3>
+                        <p>Formação superior aliada a 13 anos de atuação prática em RH, DP e processos empresariais.</p>
+                    </div>
                 </div>
             </div>
-
-            <div class="formacao-item">
-                <div class="ano">Formação concluída</div>
-                <div>
-                    <h3>Recursos Humanos</h3>
-                    <p>Formação superior na área de Gestão de Recursos Humanos.</p>
-                </div>
-            </div>
-
         </section>
 
         <!-- CONTATO -->
-        <section class="contato" id="contato">
+        <section class="contact" id="contato">
+            <div class="container contact-content">
+                <span class="section-label">CONTATO</span>
+                <h2>Vamos resolver os gargalos <span>do seu negócio?</span></h2>
+                <p>
+                    Se você busca organizar rotinas de RH/DP, automatizar controles e relatórios ou criar
+                    uma página web profissional, entre em contato para conversarmos sobre o seu cenário.
+                </p>
 
-            <div class="titulo-secao">
-                <p>VAMOS CONVERSAR?</p>
-                <h2>Entre em <span>contato.</span></h2>
+                <!-- Substitua SEU_NUMERO pelo DDI + DDD + número, ex: 5551999999999 -->
+                <a href="https://wa.me/5551999999999?text=Ol%C3%A1%20Maicon%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary">
+                    Solicitar orçamento no WhatsApp
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+
+                <div class="contact-links">
+                    <a href="mailto:maiconanjosj@gmail.com">E-mail: maiconanjosj@gmail.com</a>
+                    <a href="https://br.linkedin.com/in/maiconanjosj" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/maiconanjosj" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+
+                <span class="location">Atendimento remoto e presencial • Brasil</span>
             </div>
-
-            <p class="contato-texto">
-                Estou aberto a oportunidades, projetos e conexões
-                que envolvam tecnologia, negócios e inovação.
-            </p>
-
-            <div class="contato-links">
-                <a href="mailto:maiconanjosj@gmail.com">✉ E-mail</a>
-                <a href="https://br.linkedin.com/in/maiconanjosj" target="_blank">in LinkedIn</a>
-                <a href="https://github.com//maiconanjosj" target="_blank">⌘ GitHub</a>
-            </div>
-
         </section>
 
     </main>
 
-    <footer>
-        <p>© 2026 | Desenvolvido com HTML e CSS.</p>
-        <p>RH + Tecnologia 🚀</p>
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Maicon Anjos — Negócios, Processos & Tecnologia.</p>
+            <span>RH & DP • Automação • Web Design</span>
+        </div>
     </footer>
 
 </body>
